@@ -24,3 +24,13 @@ a {
   padding: 0.4rem 0.8rem;
   cursor: pointer;
 }
+
+.example-button-2 {
+  background: #fff5f5;
+  color: #e03131;
+  font-size: 1.8rem;
+  border-radius: 0.4rem;
+  border: #e03131 solid 2px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+}
