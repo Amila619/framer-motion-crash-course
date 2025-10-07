@@ -1,5 +1,13 @@
-import { motion, MotionConfig } from "framer-motion";
+import { motion, useAnimationControls } from "framer-motion";
+
 const AnimationControls = () => {
+
+  const controls = useAnimationControls();
+
+  const handleClick = () => {
+    controls.start("flip"); 
+  }
+
   return (
     <div
       style={{
@@ -9,6 +17,25 @@ const AnimationControls = () => {
         gap: "0.8rem",
       }}
     >
+      <button className="example-button" onClick={handleClick}>Flip it!</button>
+      <motion.div
+        style={{
+          width: 150,
+          height: 150,
+          background: "black",
+        }}
+        variants={{
+          initial: {
+            rotate: "0deg"
+          },
+          flip: {
+            rotate: "360deg"
+          }
+        }}
+        // whileHover="flip"
+        initial="initial"
+        animate={controls}
+      ></motion.div>
     </div>
   );
 };
